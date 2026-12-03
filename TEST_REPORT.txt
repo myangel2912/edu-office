@@ -1,0 +1,19 @@
+test_anonymous_blocked (test_cloud.CloudTests.test_anonymous_blocked) ... ok
+test_api_connect_mock (test_cloud.CloudTests.test_api_connect_mock) ... ok
+test_api_error_redacted (test_cloud.CloudTests.test_api_error_redacted) ... ok
+test_auth_and_no_secret_leak (test_cloud.CloudTests.test_auth_and_no_secret_leak) ... ok
+test_cross_origin_blocked (test_cloud.CloudTests.test_cross_origin_blocked) ... ok
+test_wrong_password (test_cloud.CloudTests.test_wrong_password) ... ok
+test_saved_disabled_overrides_env_default (test_scheduler.SchedulerTests.test_saved_disabled_overrides_env_default) ... ok
+test_schedule_vietnam_time_and_weekly_dedup (test_scheduler.SchedulerTests.test_schedule_vietnam_time_and_weekly_dedup) ... ok
+test_api_error_not_completion (test_workflow.WorkflowTests.test_api_error_not_completion) ... ok
+test_critical_veto_and_three_rounds (test_workflow.WorkflowTests.test_critical_veto_and_three_rounds) ... ok
+test_demo_exports_and_exclusion (test_workflow.WorkflowTests.test_demo_exports_and_exclusion) ... ok
+test_duplicate_and_persistence (test_workflow.WorkflowTests.test_duplicate_and_persistence) ... ok
+test_missing_source_and_api (test_workflow.WorkflowTests.test_missing_source_and_api) ... ok
+test_mock_success_human_gate (test_workflow.WorkflowTests.test_mock_success_human_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.614s
+
+OK
